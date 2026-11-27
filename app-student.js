@@ -805,6 +805,8 @@ var RUNTIME_JS = `
   }
 
   render();
+  }
+  jalankan();
 })();
 `;
 
